@@ -1,0 +1,35 @@
+# Private Belege und Scannerergebnisse: niemals committen.
+*.[pP][dD][fF]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[hH][eE][iI][cC]
+*.jsonl
+*.log
+_belegscanner.jsonl
+.belegscanner-*/
+_Pruefen/
+Eingang/
+Fertig/
+Belege/
+input/
+output/
+scans/
+receipts/
+data/
+
+# Python / lokale Entwicklungsumgebungen
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.conda/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.zip

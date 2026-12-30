@@ -1,0 +1,10 @@
+name: belege
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - ocrmypdf>=17
+  - tesseract
+  - poppler
+  - pypdfium2
